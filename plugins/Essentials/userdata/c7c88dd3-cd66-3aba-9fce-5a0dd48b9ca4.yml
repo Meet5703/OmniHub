@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.43.112.45
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754999152541
+  login: 1754999109389
+money: '0'
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 20.94369571990168
+  y: 30.5
+  z: 1.157436982053363
+  yaw: 51.30035400390625
+  pitch: 10.799993515014648
+last-account-name: prettystan

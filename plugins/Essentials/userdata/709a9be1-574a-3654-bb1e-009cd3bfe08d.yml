@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 152.59.19.184
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755171600499
+  login: 1755171575297
+money: '0'
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 44.71233902187617
+  y: 31.5
+  z: 1.8607101586432608
+  yaw: -125.77458190917969
+  pitch: -9.526954650878906
+last-account-name: Mikan_jOKDCh5TNt
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 10.795428493987789
+  y: 34.0
+  z: 0.9687659701889677
+  yaw: 94.19281005859375
+  pitch: -8.386415481567383

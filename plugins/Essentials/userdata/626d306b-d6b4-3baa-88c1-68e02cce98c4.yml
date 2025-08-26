@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 182.69.143.51
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754922812701
+  login: 1754922779449
+money: '0'
+last-account-name: LostSoul07
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.42824595431403195
+  y: 34.0
+  z: 0.5013658127965473
+  yaw: -86.50831604003906
+  pitch: 0.3764722943305969
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 49.05935118395976
+  y: 30.5
+  z: 0.23900595965545945
+  yaw: 82.5908432006836
+  pitch: -14.559674263000488

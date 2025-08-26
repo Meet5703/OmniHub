@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 161.142.222.66
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754987034614
+  login: 1754986759162
+money: '0'
+last-account-name: Integral
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 66.95252007064903
+  y: 45.88058717578666
+  z: -4.570104456048838
+  yaw: -58.641571044921875
+  pitch: -66.92550659179688
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 48.43315327093345
+  y: 30.5
+  z: 0.8564389377092967
+  yaw: 95.93572998046875
+  pitch: -13.9030179977417

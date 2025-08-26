@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 110.235.239.222
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755355996499
+  login: 1755355942898
+money: '0'
+last-account-name: SenpaiSpider
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.42824595431403195
+  y: 34.0
+  z: 0.5013658127965473
+  yaw: -86.50831604003906
+  pitch: 0.3764722943305969
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 45.57055093363012
+  y: 31.995200877005917
+  z: -1.2961983343471726
+  yaw: -27.0001220703125
+  pitch: 28.800010681152344

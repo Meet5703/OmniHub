@@ -1,0 +1,487 @@
+[11:45:16] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.7+6-LTS; Eclipse Adoptium Temurin-21.0.7+6) on Linux 6.8.0-71-generic (amd64)
+[11:45:16] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-226-ver/1.21.4@a838a88 (2025-04-17T19:20:57Z) for Minecraft 1.21.4
+[11:45:16] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[11:45:17] [ServerMain/INFO]: [PluginInitializerManager] Initialized 24 plugins
+[11:45:17] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (24):
+ - DecentHolograms (2.9.6), DeluxeHubReloaded (3.7.2), DeluxeMenus (1.14.1-Release), Essentials (2.21.2), EssentialsChat (2.21.2), EssentialsSpawn (2.21.2), LagAssist (2.32.3), LuckPerms (5.5.0), Maintenance (4.3.0), NoChatReports (2.7.0), OpeNLogin (1.6.7), PlaceholderAPI (2.11.6), PlugManX (2.4.1), SkinsRestorer (15.7.9), SomeCommands (1.0), Spawn (1.0), TAB (5.0.1), Vault (1.7.3-b131), ViaBackwards (5.4.2), ViaVersion (5.4.2), WorldEdit (7.3.16+cbf4bd5), WorldGuard (7.0.13+82fdc65), ZNPCsPlus (2.0.0), nLogin (10.4.22)
+[11:45:19] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:45:20] [ServerMain/INFO]: Loaded 1370 recipes
+[11:45:20] [ServerMain/INFO]: Loaded 1481 advancements
+[11:45:20] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[11:45:20] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 114.9ms
+[11:45:21] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[11:45:21] [Server thread/INFO]: Loading properties
+[11:45:21] [Server thread/INFO]: This server is running Paper version 1.21.4-226-ver/1.21.4@a838a88 (2025-04-17T19:20:57Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[11:45:21] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[11:45:21] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:45:21] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:45:21] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[11:45:21] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[11:45:22] [Server thread/INFO]: Default game type: SURVIVAL
+[11:45:22] [Server thread/INFO]: Generating keypair
+[11:45:22] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25582
+[11:45:22] [Server thread/INFO]: Using epoll channel type
+[11:45:22] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[11:45:22] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[11:45:24] [Server thread/WARN]: [org.bukkit.craftbukkit.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[11:45:24] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connect timed out
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:111) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.57.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1297) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1690) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:82) ~[authlib-6.0.57.jar:?]
+	... 9 more
+[11:45:28] [Server thread/WARN]: Legacy plugin Spawn v1.0 does not specify an api-version.
+[11:45:28] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.4.2
+[11:45:28] [Server thread/INFO]: [ViaVersion] ViaVersion 5.4.2 is now loaded. Registering protocol transformers and injecting...
+[11:45:28] [Via-Mappingloader-0/INFO]: [ViaVersion] Loading block connection mappings ...
+[11:45:28] [Via-Mappingloader-0/INFO]: [ViaVersion] Using FastUtil Long2ObjectOpenHashMap for block connections
+[11:45:29] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[11:45:29] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[11:45:29] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.0
+[11:45:29] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[11:45:29] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[11:45:29] [Server thread/INFO]: [DeluxeHubReloaded] Loading server plugin DeluxeHubReloaded v3.7.2
+[11:45:29] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.3.16+cbf4bd5
+[11:45:29] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@62fbffbc]
+[11:45:29] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.4.2
+[11:45:29] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.2
+[11:45:29] [Server thread/INFO]: [TAB] Loading server plugin TAB v5.0.1
+[11:45:29] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.13+82fdc65
+[11:45:29] [Server thread/INFO]: [SomeCommands] Loading server plugin SomeCommands v1.0
+[11:45:29] [Server thread/INFO]: [nLogin] Loading server plugin nLogin v10.4.22
+[11:45:29] [Server thread/WARN]: [nLogin] 
+[11:45:29] [Server thread/WARN]: [nLogin] THE PLUGIN LOADER HAS BEEN COMPROMISED
+[11:45:29] [Server thread/WARN]: [nLogin] A third-party software or malware has modified the nLogin loader (error: fail 3)
+[11:45:29] [Server thread/WARN]: [nLogin] If the problem persists after updating the JAR, this could indicate that your server is contaminated with malware.
+[11:45:29] [Server thread/WARN]: [nLogin] 
+[11:45:32] [Server thread/INFO]: [DecentHolograms] Loading server plugin DecentHolograms v2.9.6
+[11:45:32] [Server thread/INFO]: [LagAssist] Loading server plugin LagAssist v2.32.3
+[11:45:32] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.7.9
+[11:45:32] [Server thread/INFO]: [PlugManX] Loading server plugin PlugManX v2.4.1
+[11:45:32] [Server thread/INFO]: [OpeNLogin] Loading server plugin OpeNLogin v1.6.7
+[11:45:32] [Server thread/INFO]: [DeluxeMenus] Loading server plugin DeluxeMenus v1.14.1-Release
+[11:45:32] [Server thread/WARN]: [DeluxeMenus] Could not setup a NMS hook for your server version! The following Item options will not work: nbt_int, nbt_ints, nbt_string and nbt_strings.
+[11:45:32] [Server thread/INFO]: [Spawn] Loading server plugin Spawn v1.0
+[11:45:32] [Server thread/INFO]: [EssentialsSpawn] Loading server plugin EssentialsSpawn v2.21.2
+[11:45:32] [Server thread/INFO]: [ZNPCsPlus] Loading server plugin ZNPCsPlus v2.0.0
+[11:45:33] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.21.2
+[11:45:33] [Server thread/INFO]: [NoChatReports] Loading server plugin NoChatReports v2.7.0
+[11:45:33] [Server thread/INFO]: [Maintenance] Loading server plugin Maintenance v4.3.0
+[11:45:33] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:45:33] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.0
+[11:45:34] [Server thread/INFO]:         __    
+[11:45:34] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.0
+[11:45:34] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[11:45:34] [Server thread/INFO]: 
+[11:45:34] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[11:45:34] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[11:45:34] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[11:45:34] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[11:45:35] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1088ms)
+[11:45:35] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[11:45:35] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[11:45:35] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[11:45:35] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[11:45:35] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[11:45:35] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.16+cbf4bd5
+[11:45:35] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[11:45:35] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[11:45:35] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_4.PaperweightAdapter as the Bukkit adapter
+[11:45:35] [Server thread/INFO]: [nLogin] Enabling nLogin v10.4.22
+[11:45:38] [Server thread/WARN]: [nLogin] Awaiting remote response from api.nickuc.com...
+[11:45:55] [Server thread/INFO]: [nLogin] Successful plugin core start (took 19.56s)
+[11:45:55] [Server thread/INFO]:           __             _       
+[11:45:55] [Server thread/INFO]:   _ __   / /  ___   __ _(_)_ __  
+[11:45:55] [Server thread/INFO]:  | '_ \ / /  / _ \ / _` | | '_ \ 
+[11:45:55] [Server thread/INFO]:  | | | / /__| (_) | (_| | | | | |
+[11:45:55] [Server thread/INFO]:  |_| |_\____/\___/ \__, |_|_| |_|
+[11:45:55] [Server thread/INFO]:                   |___/            
+[11:45:55] [Server thread/INFO]:  By: www.nickuc.com - V 10.4.23
+[11:45:55] [Server thread/INFO]:  
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.7.9
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] -------------------------/Warning\-------------------------
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] This plugin is running in PROXY mode!
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] You have to put the same config.yml on all servers and on the proxy.
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] (<proxy>/plugins/SkinsRestorer/)
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] -------------------------\Warning/-------------------------
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 1.21.4.
+[11:45:55] [Server thread/WARN]: [SkinsRestorer] Proxy mode API is enabled (server.proxyMode.api), but MySQL is not set up, this is not supported. You must configure MySQL on all servers and on the proxy and use the same database.
+[11:45:55] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.7.9]
+[11:45:55] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
+[11:45:55] [Server thread/INFO]: [PlugManX] Enabling PlugManX v2.4.1
+[11:45:55] [Server thread/WARN]: [PlugManX] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11:45:55] [Server thread/WARN]: [PlugManX] It seems like you're running on paper.
+[11:45:55] [Server thread/WARN]: [PlugManX] PlugManX cannot interact with paper-plugins, yet.
+[11:45:55] [Server thread/WARN]: [PlugManX] Also, if you encounter any issues, please join my discord: https://discord.gg/GxEFhVY6ff
+[11:45:55] [Server thread/WARN]: [PlugManX] Or create an issue on GitHub: https://github.com/TheBlackEntity/PlugMan
+[11:45:55] [Server thread/WARN]: [PlugManX] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11:45:55] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[11:45:55] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[11:45:55] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[11:45:55] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
+[11:45:55] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[11:45:55] [Server thread/INFO]: Preparing level "world"
+[11:45:56] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[11:45:56] [Server thread/INFO]: Time elapsed: 0 ms
+[11:45:56] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[11:45:56] [Server thread/INFO]: Preparing spawn area: 100%
+[11:45:56] [Server thread/INFO]: Time elapsed: 355 ms
+[11:45:56] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[11:45:56] [Server thread/INFO]: Preparing spawn area: 100%
+[11:45:56] [Server thread/INFO]: Time elapsed: 44 ms
+[11:45:56] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.4.2
+[11:45:56] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.21.4 (769)
+[11:45:56] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[11:45:56] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] Enabling DeluxeHubReloaded v3.7.2
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] Based on original code from DeluxeHub
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] Modified, and maintained by Strafbefehl, 2025
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded]  Hooked into PlaceholderAPI
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] Loaded custom menu 'serverselector'.
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] [ACF] Enabled Asynchronous Tab Completion Support!
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] Loaded 14 plugin modules.
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] 
+[11:45:56] [Server thread/INFO]: [DeluxeHubReloaded] Successfully loaded in 155ms
+[11:45:56] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.4.2
+[11:45:56] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[11:45:57] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[11:45:57] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[11:45:57] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[11:45:57] [Server thread/INFO]: [Essentials] Loaded 43880 items from items.json.
+[11:45:57] [Server thread/INFO]: [Essentials] Using locale en_US
+[11:45:57] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[11:45:57] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[11:45:57] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[11:45:57] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[11:45:57] [Server thread/INFO]: [TAB] Enabling TAB v5.0.1
+[11:45:57] [Server thread/INFO]: [TAB] Failed to initialize minecraft fields for Scoreboards due to a compatibility error. Using fallback solution using Paper API. This will result in: 
+#1: Compatibility with other plugins being reduced
+[11:45:57] [Server thread/INFO]: [TAB] Failed to initialize minecraft fields for tablist entry management due to a compatibility error. Using fallback solution using Bukkit API. This will result in: 
+#1: Layout feature will not work
+#2: Prevent-spectator-effect feature will not work
+#3: Ping spoof feature will not work
+#4: Tablist formatting missing anti-override
+#5: Tablist formatting not supporting relational placeholders
+[11:45:57] [Server thread/INFO]: [TAB] Failed to initialize minecraft fields for sending Header/Footer due to a compatibility error. Using fallback solution using Paper API. 
+[11:45:57] [Server thread/INFO]: [TAB] Please update the plugin to a version with native support for your server version for optimal experience. This plugin version was made for 1.5 - 1.21.3.
+[11:45:57] [Server thread/INFO]: [TAB] Loaded NMS hook in 61ms
+[11:45:57] [Server thread/INFO]: [TAB] [WARN] [config.yml] Missing configuration section "placeholderapi-refresh-intervals.default-refresh-interval" of type Integer, using default value 500.
+[11:45:57] [Server thread/INFO]: [TAB] [WARN] [config.yml] Missing configuration section "placeholderapi-refresh-intervals" of type Map, using default value {}.
+[11:45:57] [Server thread/INFO]: [TAB] [WARN] [config.yml] Configuration section "playerlist-objective" has unknown key "title". Valid keys: [enabled, value, fancy-value, disable-condition]
+[11:45:57] [Server thread/INFO]: [TAB] [WARN] [config.yml] Configuration section "playerlist-objective" has unknown key "render-type". Valid keys: [enabled, value, fancy-value, disable-condition]
+[11:45:57] [Server thread/INFO]: [TAB] [WARN] [config.yml] Configuration section "scoreboard" has unknown key "respect-other-plugins". Valid keys: [enabled, toggle-command, remember-toggle-choice, hidden-by-default, use-numbers, static-number, delay-on-join-milliseconds, scoreboards]
+[11:45:57] [Server thread/INFO]: [TAB] [WARN] Found a total of 5 issues.
+[11:45:57] [Server thread/INFO]: [TAB] Enabled in 140ms
+[11:45:57] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.13+82fdc65
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[11:45:58] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[11:45:58] [Server thread/INFO]: [WorldGuard] Loading region data...
+[11:45:58] [Server thread/INFO]: [SomeCommands] Enabling SomeCommands v1.0
+[11:45:58] [Server thread/INFO]: [DecentHolograms] Enabling DecentHolograms v2.9.6
+[11:45:58] [Server thread/INFO]: [DecentHolograms] Initialized NMS adapter for v1_21_R3 (1.21.4).
+[11:45:58] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: 1.21.4! Trying to find NMS support
+[11:45:58] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_21_R3' loaded!
+[11:45:58] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'DecentHolograms' to create a bStats instance!
+[11:45:58] [Server thread/INFO]: [DecentHolograms] NBT-API loaded successfully.
+[11:45:58] [Server thread/INFO]: [LagAssist] Enabling LagAssist v2.32.3
+[11:45:58] [Server thread/INFO]: §2§lLag§f§lAssist §e» §fEnabling Systems:
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fEconomy manager
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fSmart Mob Tools.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fMicroFeatures.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fHopper Manager.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fRedstone Culler.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fPhysics-Tweaker.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fLag Monitor.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fMapVisualizer.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fChunk Analyser.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fChunk Limiter.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fStatsAnalyse.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fSpawner Manager.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fGUI.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fInjecting PacketListener.
+[11:45:58] [Server thread/INFO]:     §e[§a✔§e] §fAPI Tools.
+[11:45:58] [Server thread/INFO]: [OpeNLogin] Enabling OpeNLogin v1.6.7
+[11:45:58] [Server thread/INFO]: [OpeNLogin] nLogin was detected, turning off plugin...
+[11:45:58] [Server thread/INFO]: [OpeNLogin] Disabling OpeNLogin v1.6.7
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] Enabling DeluxeMenus v1.14.1-Release
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into PlaceholderAPI!
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into Vault!
+[11:45:58] [Server thread/ERROR]: [DeluxeMenus] open_command specified for menu: advanced_menu already exists for another menu!
+Skipping menu: advanced_menu
+[11:45:58] [Server thread/ERROR]: [DeluxeMenus] open_command specified for menu: requirements_menu already exists for another menu!
+Skipping menu: requirements_menu
+[11:45:58] [Server thread/WARN]: [DeluxeMenus] Found 'data' option for item: filler in menu: discord. This option is deprecated and will be removed soon. Please use 'damage' instead.
+[11:45:58] [Server thread/WARN]: [DeluxeMenus] Found 'data' option for item: invite in menu: discord. This option is deprecated and will be removed soon. Please use 'damage' instead.
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] Registered command: discord for menu: discord
+[11:45:58] [Server thread/WARN]: [DeluxeMenus] Found 'data' option for item: filler in menu: youtube. This option is deprecated and will be removed soon. Please use 'damage' instead.
+[11:45:58] [Server thread/WARN]: [DeluxeMenus] Found 'data' option for item: youtube in menu: youtube. This option is deprecated and will be removed soon. Please use 'damage' instead.
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] Registered command: youtube for menu: youtube
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] 3 GUI menus loaded!
+[11:45:58] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: deluxemenus [1.14.1-Release]
+[11:45:58] [Server thread/INFO]: [DeluxeMenus] You are running the latest version of DeluxeMenus!
+[11:45:58] [Server thread/INFO]: [Spawn] Enabling Spawn v1.0*
+[11:45:58] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.21.2
+[11:45:58] [Server thread/INFO]: [EssentialsSpawn] Starting Metrics. Opt-out using the global bStats config.
+[11:45:58] [Server thread/INFO]: [ZNPCsPlus] Enabling ZNPCsPlus v2.0.0
+[11:45:58] [Server thread/INFO]:   ___       __   __  __
+[11:45:58] [Server thread/INFO]:    _/ |\ | |__) |   (__` __|__   ZNPCsPlus v2.0.0
+[11:45:58] [Server thread/INFO]:   /__ | \| |    |__ .__)   |     Maintained with ❤  by Pyr#6969
+[11:45:58] [Server thread/INFO]: 
+[11:45:58] [Server thread/INFO]:  * Initializing libraries...
+[11:45:58] [Server thread/INFO]:  * Initializing components...
+[11:45:58] [Server thread/INFO]:  * Registering components...
+[11:45:58] [Server thread/INFO]:  * Starting tasks...
+[11:45:58] [Server thread/INFO]:  * Loading data...
+[11:45:58] [Server thread/INFO]:  * Loading complete! (236ms)
+[11:45:58] [Server thread/INFO]: 
+[11:45:58] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.21.2
+[11:45:58] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[11:45:58] [Server thread/INFO]: [NoChatReports] Enabling NoChatReports v2.7.0
+[11:45:58] [Server thread/INFO]: [NoChatReports] Loading support for Minecraft version: 1.21.4
+[11:45:58] [Server thread/INFO]: [Maintenance] Enabling Maintenance v4.3.0
+[11:45:58] [Server thread/INFO]: [spark] Starting background profiler...
+[11:45:59] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[11:45:59] [Server thread/INFO]: Done preparing level "world" (3.192s)
+[11:45:59] [Server thread/INFO]: Running delayed init tasks
+[11:45:59] [Craft Scheduler Thread - 5 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[11:45:59] [Craft Scheduler Thread - 8 - DecentHolograms/INFO]: [DecentHolograms] Loading holograms... 
+[11:45:59] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[11:45:59] [Craft Scheduler Thread - 7 - Essentials/INFO]: [Essentials] Fetching version information...
+[11:45:59] [Craft Scheduler Thread - 11 - NoChatReports/INFO]: [NoChatReports] Checking for updates...
+[11:45:59] [Craft Scheduler Thread - 14 - Vault/INFO]: [Vault] Checking for Updates ... 
+[11:45:59] [Craft Scheduler Thread - 8 - DecentHolograms/INFO]: [DecentHolograms] Loaded 2 holograms!
+[11:45:59] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+[11:45:59] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+[11:45:59] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: vault [1.8.3]
+[11:45:59] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.8]
+[11:45:59] [Server thread/INFO]: 4 placeholder hook(s) registered!
+[11:45:59] [Server thread/INFO]: Done (43.260s)! For help, type "help"
+[11:46:02] [Craft Scheduler Thread - 5 - LagAssist/INFO]: §2§lLag§f§lAssist §e» §fYou are up to date with LagAssist.
+[11:46:02] [Craft Scheduler Thread - 11 - NoChatReports/INFO]: [NoChatReports] You are running the latest version.
+[11:47:25] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com. 
+ If this message is repeated a lot, please see https://skinsrestorer.net/firewall
+[11:48:09] [placeholderapi-io-#0/WARN]: [PlaceholderAPI] Failed to download expansion information
+java.net.ConnectException: Connection timed out
+	at java.base/sun.nio.ch.Net.connect0(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.connect(Net.java:589) ~[?:?]
+	at java.base/sun.nio.ch.Net.connect(Net.java:578) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:686) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:183) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:280) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:386) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:408) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1319) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1252) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1067) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1690) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614) ~[?:?]
+	at java.base/java.net.URL.openStream(URL.java:1325) ~[?:?]
+	at com.google.common.io.Resources$UrlByteSource.openStream(Resources.java:70) ~[guava-33.3.1-jre.jar:?]
+	at com.google.common.io.ByteSource.read(ByteSource.java:296) ~[guava-33.3.1-jre.jar:?]
+	at com.google.common.io.ByteSource$AsCharSource.read(ByteSource.java:486) ~[guava-33.3.1-jre.jar:?]
+	at com.google.common.io.Resources.toString(Resources.java:109) ~[guava-33.3.1-jre.jar:?]
+	at PlaceholderAPI-2.11.6 (1).jar/me.clip.placeholderapi.expansion.manager.CloudExpansionManager.lambda$fetch$4(CloudExpansionManager.java:182) ~[PlaceholderAPI-2.11.6 (1).jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[11:48:10] [Folia Async Scheduler Thread #3/ERROR]: [nLogin] Could not connect to the api - internet unavailable or HTTPS port closed (this likely is a hosting error!)
+[11:48:14] [Craft Scheduler Thread - 14 - Vault/INFO]: [Vault] There was an issue attempting to check for the latest version.
+[11:48:14] [Craft Scheduler Thread - 14 - Vault/INFO]: [Vault] No new version available
+[11:48:18] [Craft Scheduler Thread - 7 - Essentials/WARN]: [Essentials] Unable to check your version! Self-built? Build information: id:'2.21.2' branch:'2.x' isDev:false.
+[11:50:30] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connect timed out
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:111) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.57.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1297) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1690) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:82) ~[authlib-6.0.57.jar:?]
+	... 9 more
+[11:56:52] [Server thread/INFO]: ℹ Server Plugins (24):
+[11:56:52] [Server thread/INFO]: Bukkit Plugins:
+[11:56:52] [Server thread/INFO]:  - DecentHolograms, DeluxeHubReloaded, DeluxeMenus, Essentials, EssentialsChat, EssentialsSpawn, LagAssist, LuckPerms, Maintenance, nLogin
+[11:56:52] [Server thread/INFO]:  NoChatReports, OpeNLogin, PlaceholderAPI, PlugManX, SkinsRestorer, SomeCommands, *Spawn, TAB, Vault, ViaBackwards
+[11:56:52] [Server thread/INFO]:  ViaVersion, WorldEdit, WorldGuard, ZNPCsPlus
+[12:00:35] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connect timed out
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:111) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.57.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1297) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1690) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:82) ~[authlib-6.0.57.jar:?]
+	... 9 more
+[12:04:29] [User Authenticator #0/INFO]: UUID of player VedPlayzInd7 is 07a52171-e715-3495-81b2-db6838d493de
+[12:04:30] [Server thread/INFO]: [NoChatReports] Setting up player: VedPlayzInd7
+[12:04:30] [Server thread/INFO]: + VedPlayzInd7 Connected
+[12:04:30] [Server thread/INFO]: VedPlayzInd7[/106.222.212.244:33552] logged in with entity id 88 at ([world]0.42824595431403195, 34.0, 0.5013658127965473)
+[12:04:49] [Server thread/INFO]: VedPlayzInd7 lost connection: Disconnected
+[12:04:49] [Server thread/INFO]: [NoChatReports] Forgetting player: VedPlayzInd7
+[12:04:49] [Server thread/INFO]: - VedPlayzInd7 Disconnected
+[12:20:40] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connect timed out
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:111) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.57.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.57.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1297) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1690) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:82) ~[authlib-6.0.57.jar:?]
+	... 9 more
+[12:26:24] [User Authenticator #1/INFO]: UUID of player X_XJustinBGX_X is f8c58282-b3b9-3ed9-b6ea-31abae909ab9
+[12:26:25] [Server thread/INFO]: [NoChatReports] Setting up player: X_XJustinBGX_X
+[12:26:25] [Server thread/INFO]: + X_XJustinBGX_X Connected
+[12:26:25] [Server thread/INFO]: X_XJustinBGX_X[/110.235.239.222:39892] logged in with entity id 90 at ([world]0.42824595431403195, 34.0, 0.5013658127965473)
+[12:26:45] [Server thread/INFO]: X_XJustinBGX_X lost connection: Disconnected
+[12:26:45] [Server thread/INFO]: [NoChatReports] Forgetting player: X_XJustinBGX_X
+[12:26:45] [Server thread/INFO]: - X_XJustinBGX_X Disconnected
+[12:54:39] [User Authenticator #2/INFO]: UUID of player Pbnoor is 19f8174f-3b54-37b1-b16a-6bc0a9d6b902
+[12:54:41] [Server thread/INFO]: [NoChatReports] Setting up player: Pbnoor
+[12:54:41] [Server thread/INFO]: + Pbnoor Connected
+[12:54:41] [Server thread/INFO]: Pbnoor[/117.219.118.20:37364] logged in with entity id 92 at ([world]0.42824595431403195, 34.0, 0.5013658127965473)
+[12:55:25] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com. 
+ If this message is repeated a lot, please see https://skinsrestorer.net/firewall
+[12:55:36] [Server thread/INFO]: Pbnoor lost connection: Disconnected
+[12:55:36] [Server thread/INFO]: [NoChatReports] Forgetting player: Pbnoor
+[12:55:36] [Server thread/INFO]: - Pbnoor Disconnected

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 103.166.47.255
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755411435200
+  login: 1755411391098
+money: '0'
+last-account-name: Jarif13
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.42824595431403195
+  y: 34.0
+  z: 0.5013658127965473
+  yaw: -86.50831604003906
+  pitch: 0.3764722943305969
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.0
+  y: 34.0
+  z: 0.0
+  yaw: 2.1000003814697266
+  pitch: -6.450000286102295

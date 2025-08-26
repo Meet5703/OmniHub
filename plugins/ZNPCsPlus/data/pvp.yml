@@ -1,0 +1,28 @@
+id: pvp
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: b68509bc-34c5-4e27-b0df-f0d010d2fa46
+world: world
+location:
+  x: 45.526023915598294
+  y: 32.0625
+  z: 4.5002754889639895
+  yaw: 112.06024
+  pitch: 10.852145
+type: player
+properties:
+  skin_left_leg: 'true'
+  skin_right_leg: 'true'
+  skin: mirror
+  skin_jacket: 'true'
+  skin_cape: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  look: PER_PLAYER
+hologram:
+  lines:
+  - '&#fb0000&l⚔&#fc0000&l︎ &#fc0000&lP&#fd0000&lV&#fe0000&lP &#fe0000&l⚔&#ff0000&l︎'
+  - '&7&oComing Soon....'
+actions: []

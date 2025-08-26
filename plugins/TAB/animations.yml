@@ -1,0 +1,80 @@
+# These are all the animations that are used for the plugin. 
+# Don't change the 'change-interval' setting.
+# If you want to replace the default colorscheme with another hexcode, type ctrl + f to search for
+# #16D9F3 and get a hex code from this website (https://htmlcolorcodes.com/) to replace it with.
+
+InfoTurnstileLabels:
+  change-interval: 6400
+  texts:
+    # You probably don't need to customize this.
+    - "&9&nᴅɪꜱᴄᴏʀᴅ &r&7| &fꜱᴛᴏʀᴇ &7| &fʜᴇʟᴘ &7| &fᴏᴛʜᴇʀ"
+    - "&fᴅɪꜱᴄᴏʀᴅ &7| &a&nꜱᴛᴏʀᴇ &r&7| &fʜᴇʟᴘ &7| &fᴏᴛʜᴇʀ"
+    - "&fᴅɪꜱᴄᴏʀᴅ &7| &fꜱᴛᴏʀᴇ &7| &c&nʜᴇʟᴘ &r&7| &fᴏᴛʜᴇʀ"
+    - "&fᴅɪꜱᴄᴏʀᴅ &7| &fꜱᴛᴏʀᴇ &7| &fʜᴇʟᴘ &7| &d&nᴏᴛʜᴇʀ"
+
+InfoTurnstileInfoText:
+  change-interval: 6400
+  texts:
+  # Customize these if you want!
+  - "&fJoin the discord for events and more!"
+  - "&fPurchase ranks and crate keys in the store!"
+  - "&fNeed help? Visit our forums or discord!"
+  - "&fAnything else? Let us know how we can make your experience better!"
+
+InfoTurnstileInfoLink:
+  change-interval: 6400
+  texts:
+  # Use the fancy fonts generator (https://allfancytext.com/minecraft-fancy-fonts-generator.html) to customize the links.
+  - "&#16D9F3ʏᴏᴜʀꜱᴇʀᴠᴇʀ.ɴᴇᴛ/ᴅɪꜱᴄᴏʀᴅ"
+  - "&#16D9F3ꜱᴏᴛʀᴇ.ʏᴏᴜʀꜱᴇʀᴠᴇʀ.ɴᴇᴛ"
+  - "&#16D9F3/ʜᴇʟᴘ ᴏʀ /ᴅɪꜱᴄᴏʀᴅ"
+  - "&#16D9F3ᴛʏᴘᴇ ɪɴ ᴄʜᴀᴛ"
+
+InfoTurnstileProgressBar:
+  # Replace the color if you want.
+  change-interval: 400
+  texts:
+    - "&#16D9F3□□□□□□□□□□□□□□□"
+    - "&#16D9F3■□□□□□□□□□□□□□□"
+    - "&#16D9F3■■□□□□□□□□□□□□□"
+    - "&#16D9F3■■■□□□□□□□□□□□□"
+    - "&#16D9F3■■■■□□□□□□□□□□□"
+    - "&#16D9F3■■■■■□□□□□□□□□□"
+    - "&#16D9F3■■■■■■□□□□□□□□□"
+    - "&#16D9F3■■■■■■■□□□□□□□□"
+    - "&#16D9F3■■■■■■■■□□□□□□□"
+    - "&#16D9F3■■■■■■■■■□□□□□□"
+    - "&#16D9F3■■■■■■■■■■□□□□□"
+    - "&#16D9F3■■■■■■■■■■■□□□□"
+    - "&#16D9F3■■■■■■■■■■■■□□□"
+    - "&#16D9F3■■■■■■■■■■■■■□□"
+    - "&#16D9F3■■■■■■■■■■■■■■□"
+    - "&#16D9F3■■■■■■■■■■■■■■■"
+ServerLogo:
+  change-interval: 50
+  texts:
+  - "&#FF0015&lO&#FF0000&lM&#FF0015&lN&#FF002B&lI&#FE0040&lC&#FE0055&lR&#FE006A&lA&#FE0080&lF&#FD0095&lT &#FD00AA&lS&#FD00BF&lM&#FD00D5&lP"
+  - "&#FF002B&lO&#FF0015&lM&#FF0000&lN&#FF0015&lI&#FF002B&lC&#FE0040&lR&#FE0055&lA&#FE006A&lF&#FE0080&lT &#FD0095&lS&#FD00AA&lM&#FD00BF&lP"
+  - "&#FE0040&lO&#FF002B&lM&#FF0015&lN&#FF0000&lI&#FF0015&lC&#FF002B&lR&#FE0040&lA&#FE0055&lF&#FE006A&lT &#FE0080&lS&#FD0095&lM&#FD00AA&lP"
+  - "&#FE0055&lO&#FE0040&lM&#FF002B&lN&#FF0015&lI&#FF0000&lC&#FF0015&lR&#FF002B&lA&#FE0040&lF&#FE0055&lT &#FE006A&lS&#FE0080&lM&#FD0095&lP"
+  - "&#FE006A&lO&#FE0055&lM&#FE0040&lN&#FF002B&lI&#FF0015&lC&#FF0000&lR&#FF0015&lA&#FF002B&lF&#FE0040&lT &#FE0055&lS&#FE006A&lM&#FE0080&lP"
+  - "&#FE0080&lO&#FE006A&lM&#FE0055&lN&#FE0040&lI&#FF002B&lC&#FF0015&lR&#FF0000&lA&#FF0015&lF&#FF002B&lT &#FE0040&lS&#FE0055&lM&#FE006A&lP"
+  - "&#FD0095&lO&#FE0080&lM&#FE006A&lN&#FE0055&lI&#FE0040&lC&#FF002B&lR&#FF0015&lA&#FF0000&lF&#FF0015&lT &#FF002B&lS&#FE0040&lM&#FE0055&lP"
+  - "&#FD00AA&lO&#FD0095&lM&#FE0080&lN&#FE006A&lI&#FE0055&lC&#FE0040&lR&#FF002B&lA&#FF0015&lF&#FF0000&lT &#FF0015&lS&#FF002B&lM&#FE0040&lP"
+  - "&#FD00BF&lO&#FD00AA&lM&#FD0095&lN&#FE0080&lI&#FE006A&lC&#FE0055&lR&#FE0040&lA&#FF002B&lF&#FF0015&lT &#FF0000&lS&#FF0015&lM&#FF002B&lP"
+  - "&#FD00D5&lO&#FD00BF&lM&#FD00AA&lN&#FD0095&lI&#FE0080&lC&#FE006A&lR&#FE0055&lA&#FE0040&lF&#FF002B&lT &#FF0015&lS&#FF0000&lM&#FF0015&lP"
+  - "&#FC00EA&lO&#FD00D5&lM&#FD00BF&lN&#FD00AA&lI&#FD0095&lC&#FE0080&lR&#FE006A&lA&#FE0055&lF&#FE0040&lT &#FF002B&lS&#FF0015&lM&#FF0000&lP"
+  - "&#FC00FF&lO&#FC00EA&lM&#FD00D5&lN&#FD00BF&lI&#FD00AA&lC&#FD0095&lR&#FE0080&lA&#FE006A&lF&#FE0055&lT &#FE0040&lS&#FF002B&lM&#FF0015&lP"
+  - "&#FC00EA&lO&#FC00FF&lM&#FC00EA&lN&#FD00D5&lI&#FD00BF&lC&#FD00AA&lR&#FD0095&lA&#FE0080&lF&#FE006A&lT &#FE0055&lS&#FE0040&lM&#FF002B&lP"
+  - "&#FD00D5&lO&#FC00EA&lM&#FC00FF&lN&#FC00EA&lI&#FD00D5&lC&#FD00BF&lR&#FD00AA&lA&#FD0095&lF&#FE0080&lT &#FE006A&lS&#FE0055&lM&#FE0040&lP"
+  - "&#FD00BF&lO&#FD00D5&lM&#FC00EA&lN&#FC00FF&lI&#FC00EA&lC&#FD00D5&lR&#FD00BF&lA&#FD00AA&lF&#FD0095&lT &#FE0080&lS&#FE006A&lM&#FE0055&lP"
+  - "&#FD00AA&lO&#FD00BF&lM&#FD00D5&lN&#FC00EA&lI&#FC00FF&lC&#FC00EA&lR&#FD00D5&lA&#FD00BF&lF&#FD00AA&lT &#FD0095&lS&#FE0080&lM&#FE006A&lP"
+  - "&#FD0095&lO&#FD00AA&lM&#FD00BF&lN&#FD00D5&lI&#FC00EA&lC&#FC00FF&lR&#FC00EA&lA&#FD00D5&lF&#FD00BF&lT &#FD00AA&lS&#FD0095&lM&#FE0080&lP"
+  - "&#FE0080&lO&#FD0095&lM&#FD00AA&lN&#FD00BF&lI&#FD00D5&lC&#FC00EA&lR&#FC00FF&lA&#FC00EA&lF&#FD00D5&lT &#FD00BF&lS&#FD00AA&lM&#FD0095&lP"
+  - "&#FE006A&lO&#FE0080&lM&#FD0095&lN&#FD00AA&lI&#FD00BF&lC&#FD00D5&lR&#FC00EA&lA&#FC00FF&lF&#FC00EA&lT &#FD00D5&lS&#FD00BF&lM&#FD00AA&lP"
+  - "&#FE0055&lO&#FE006A&lM&#FE0080&lN&#FD0095&lI&#FD00AA&lC&#FD00BF&lR&#FD00D5&lA&#FC00EA&lF&#FC00FF&lT &#FC00EA&lS&#FD00D5&lM&#FD00BF&lP"
+  - "&#FE0040&lO&#FE0055&lM&#FE006A&lN&#FE0080&lI&#FD0095&lC&#FD00AA&lR&#FD00BF&lA&#FD00D5&lF&#FC00EA&lT &#FC00FF&lS&#FC00EA&lM&#FD00D5&lP"
+  - "&#FF002B&lO&#FE0040&lM&#FE0055&lN&#FE006A&lI&#FE0080&lC&#FD0095&lR&#FD00AA&lA&#FD00BF&lF&#FD00D5&lT &#FC00EA&lS&#FC00FF&lM&#FC00EA&lP"
+  - "&#FF0015&lO&#FF002B&lM&#FE0040&lN&#FE0055&lI&#FE006A&lC&#FE0080&lR&#FD0095&lA&#FD00AA&lF&#FD00BF&lT &#FD00D5&lS&#FC00EA&lM&#FC00FF&lP"
+  - "&#FF0000&lO&#FF0015&lM&#FF002B&lN&#FE0040&lI&#FE0055&lC&#FE006A&lR&#FE0080&lA&#FD0095&lF&#FD00AA&lT &#FD00BF&lS&#FD00D5&lM&#FC00EA&lP"
+

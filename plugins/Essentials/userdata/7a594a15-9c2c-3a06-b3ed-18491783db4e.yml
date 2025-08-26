@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 106.219.88.127
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755513558007
+  login: 1755513542805
+money: '0'
+last-account-name: SnowQween_
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.42824595431403195
+  y: 34.0
+  z: 0.5013658127965473
+  yaw: -86.50831604003906
+  pitch: 0.3764722943305969
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 45.44836636718561
+  y: 31.676759275064235
+  z: 0.07496591165799629
+  yaw: -63.59989929199219
+  pitch: -9.749994277954102

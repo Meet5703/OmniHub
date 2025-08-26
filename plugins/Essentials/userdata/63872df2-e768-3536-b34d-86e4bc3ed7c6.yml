@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 24.87.43.145
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755425275152
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755577052156
+  login: 1755577034305
+money: '0'
+last-account-name: JasjotGamingMVM
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 44.391355041626724
+  y: 30.5
+  z: 0.4794846031541764
+  yaw: -95.100341796875
+  pitch: -25.394296646118164
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.0
+  y: 34.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0

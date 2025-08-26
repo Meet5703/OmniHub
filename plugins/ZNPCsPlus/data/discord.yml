@@ -1,0 +1,27 @@
+id: discord
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: edaaf381-7ced-4426-82bc-7f0aab940630
+world: world
+location:
+  x: 44.51173449715572
+  y: 31.0625
+  z: -7.521840930848723
+  yaw: 46.249542
+  pitch: 0.85571986
+type: player
+properties:
+  skin_left_leg: 'true'
+  skin_right_leg: 'true'
+  skin: mirror
+  skin_jacket: 'true'
+  skin_cape: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  look: PER_PLAYER
+hologram:
+  lines: []
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;ZG0gb3BlbiBkaXNjb3Jk;1000;ANY_CLICK;0

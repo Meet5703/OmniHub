@@ -1,0 +1,28 @@
+id: events
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 7ea13ea7-bc8f-4906-841e-50d5d1499e34
+world: world
+location:
+  x: 45.44831399866698
+  y: 32.0625
+  z: -3.419667922457489
+  yaw: 72.82063
+  pitch: 27.117863
+type: player
+properties:
+  skin_left_leg: 'true'
+  skin_right_leg: 'true'
+  skin: mirror
+  skin_jacket: 'true'
+  skin_cape: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  look: PER_PLAYER
+hologram:
+  lines:
+  - '&#fb0fdcE&#f525e2V&#f03be8E&#ea52eeN&#e468f3T&#df7ef9S &#d994ff☄'
+  - '&7&oComing Soon...'
+actions: []

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.43.0.116
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755435347505
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755523318606
+  login: 1755523277607
+money: '0'
+last-account-name: MvM_SPIKE
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 2.699999988079071
+  y: 39.998404178607224
+  z: -4.937248386917049
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 44.69999998807907
+  y: 30.5
+  z: 0.4579274605511943
+  yaw: -83.49786376953125
+  pitch: -9.959718704223633

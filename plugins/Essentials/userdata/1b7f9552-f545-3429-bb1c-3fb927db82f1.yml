@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.47.153.17
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754892711787
+  login: 1754892696992
+money: '0'
+last-account-name: SubhamCops
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 32.10767525780489
+  y: 30.0
+  z: 0.6493732287198134
+  yaw: 112.04993438720703
+  pitch: 0.9000008702278137
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 44.69999998807907
+  y: 30.5
+  z: 0.8047833998426195
+  yaw: -96.45018768310547
+  pitch: -9.75000286102295

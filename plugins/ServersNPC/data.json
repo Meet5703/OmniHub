@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTc1NDg0NDY5MDMzMywKICAicHJvZmlsZUlkIiA6ICJhODY1MjI5ZTUwM2E0YzJkOTE4ZjM1ODU3ZDA3MWQ1MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdXJ2aXZhbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYjQwNmJjMWNiYzVmODVjMzQzMjliZjBhMjM2MjUyMzVjNTI5ZWNiMGRmYzVlYWE5NTM5ZDQ0M2UwMGNjMDciCiAgICB9CiAgfQp9",
+    "signature": "jgksMkXVJ9tzh4FL03nqu5706Fd+qUC31R6J9AXpUSv3zU7sShudOaIwnat5anGsDhruL2FP0GdhCcAf0OjbMWQ7LZKff+5LI8Z83w02oI7Pdd8OxSK+JNXwsS0e0BQe/q8WNaiye4S3wPXQlm8XPiQmDy1Iu2fITQaZEPDOvg6ZdDmOsm12jeT0RMgUfNYjeyL3RYlcdipPILDOaQKUYxcZsFBNCC7BoOuWxcbH5myUjiDFb3bPMmnIFBi7P1l7B6Ypk818XYaJ9p0pQi5eXtay5/jDxIJdBBFSaLDj+8qVSUPoUZhKjKw58E1FhjmngKOoUUc99wr4pTgnSBbZrjVhbcK875fFLtPMvzQZO7PXtjuy8Xoh63EHvZUFTGvhSxPmBjRkeIxxNhtnI1mAZA/rG2WzZtxCxha+H73VnOtOh3WEGbqEmPUkeUwpL7VYwp2CUYAAlxzYXSAFAZXUdEXYoiI6UaoCndOoeA6HwE+V1hlioXaO/cUMC06fKLV2k2wBTR8SqelR8oSxKPuxgzHu8t9NsKotkdS3lzPAlnmMO8T72IjbO0qtOdVtA9n38vHDok5dLYsMHfq9EsQuShm9Jqoz1VlRmkE9vdJZ/o6LtXOuyyiM3LTYbL6vk2Irol8PX3xT0SYjxVrTO4Wju/wFqc48Gk1IP7fGZS+ITsk=",
+    "skinName": "Steve",
+    "location": {
+      "world": "world",
+      "x": 46.5,
+      "y": 32.0625,
+      "z": 0.5,
+      "yaw": 87.30015,
+      "pitch": 27.299988
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "survival"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "server survival",
+        "delay": 0
+      },
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "server survival",
+        "delay": 0
+      },
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "server",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  }
+]

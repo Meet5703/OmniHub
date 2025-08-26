@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 175.101.99.40
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754896192001
+  login: 1754896175650
+money: '0'
+last-account-name: ITS_TGYT
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.7113478435981064
+  y: 36.0
+  z: 0.5486470324386751
+  yaw: -90.46984100341797
+  pitch: 2.75152850151062
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: -12.370930814459227
+  y: 34.0
+  z: -0.2075444967680491
+  yaw: 88.49998474121094
+  pitch: 14.550005912780762

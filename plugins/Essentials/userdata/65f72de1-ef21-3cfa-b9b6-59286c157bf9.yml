@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 106.194.103.155
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755007983924
+  login: 1755007909322
+money: '0'
+last-account-name: divinebro
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.548173260314225
+  y: 34.0
+  z: 0.5176312033506242
+  yaw: -90.0299301147461
+  pitch: 0.38488250970840454
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 44.927620200262616
+  y: 31.5
+  z: -0.5561593580865288
+  yaw: -55.468231201171875
+  pitch: 1.6820878982543945

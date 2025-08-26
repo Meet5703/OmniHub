@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.47.133.10
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754893120236
+  login: 1754893068589
+money: '0'
+last-account-name: ItzWarriorz
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.7113478435981064
+  y: 36.0
+  z: 0.5486470324386751
+  yaw: -90.46984100341797
+  pitch: 2.75152850151062
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 45.18518488206736
+  y: 31.5
+  z: -0.3267660355386737
+  yaw: -48.2999267578125
+  pitch: 1.34999680519104

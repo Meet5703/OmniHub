@@ -1,0 +1,27 @@
+id: youtube
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 111a6f87-4d16-4aac-a39e-fc53c97cf906
+world: world
+location:
+  x: 44.541580987340055
+  y: 31.0625
+  z: 8.510857886702237
+  yaw: 133.40921
+  pitch: -0.10281548
+type: player
+properties:
+  skin_left_leg: 'true'
+  skin_right_leg: 'true'
+  skin: mirror
+  skin_jacket: 'true'
+  skin_cape: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  look: PER_PLAYER
+hologram:
+  lines: []
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;ZG0gb3BlbiB5b3V0dWJl;1000;ANY_CLICK;0

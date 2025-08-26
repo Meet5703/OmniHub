@@ -1,0 +1,31 @@
+id: survival
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 8ab7053b-233e-40d2-a070-bff9698226ca
+world: world
+location:
+  x: 46.60675681897915
+  y: 32.0625
+  z: 0.5847349601709423
+  yaw: 63.095207
+  pitch: 14.453086
+type: player
+properties:
+  skin_left_leg: 'true'
+  skin_right_leg: 'true'
+  skin: mirror
+  skin_jacket: 'true'
+  skin_cape: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  look: CLOSEST_PLAYER
+hologram:
+  lines:
+  - '&#5afb19&lS&#69fc2e&lU&#77fc43&lR&#86fd58&lV&#94fd6e&lI&#a3fe83&lV&#b1fe98&lA&#c0ffad&lL'
+  - '&#196cfb&l→ &#1b78fb&lC&#1d85fb&lL&#2091fb&lI&#229dfa&lC&#24a9fa&lK &#26b6fa&lT&#28c2fa&lO
+    &#2acefa&lJ&#2ddafa&lO&#2fe7f9&lI&#31f3f9&lN &#33fff9&l←'
+actions:
+- lol.pyr.znpcsplus.interaction.switchserver.SwitchServerAction;;1000;RIGHT_CLICK;0
+- lol.pyr.znpcsplus.interaction.switchserver.SwitchServerAction;c3Vydml2YWw=;1000;RIGHT_CLICK;0

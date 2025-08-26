@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.37.116.144
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754900216410
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754991940364
+  login: 1754991858662
+money: '0'
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 46.46066878730156
+  y: 32.0625
+  z: 1.2702530310110833
+  yaw: 129.15037536621094
+  pitch: 9.749971389770508
+last-account-name: grimcoronet098
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.08109375720440751
+  y: 34.0
+  z: 0.06289042429355263
+  yaw: -0.1499999761581421
+  pitch: -1.3500001430511475

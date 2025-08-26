@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 103.110.16.219
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754979878914
+  login: 1754979865369
+money: '0'
+last-account-name: Love_Yadav6286
+lastlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 0.7113478435981064
+  y: 36.0
+  z: 0.5486470324386751
+  yaw: -90.46984100341797
+  pitch: 2.75152850151062
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 44.955837625982575
+  y: 31.524424088213678
+  z: 0.20003709411909576
+  yaw: -78.96072387695312
+  pitch: 2.9557504653930664

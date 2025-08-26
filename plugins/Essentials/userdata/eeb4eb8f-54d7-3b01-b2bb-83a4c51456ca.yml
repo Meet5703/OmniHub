@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 206.116.229.68
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755594302455
+  login: 1755594049353
+money: '0'
+last-account-name: Ansh_Rohit_MvM
+logoutlocation:
+  world: 4d17eb95-b92c-45e7-9254-ad2e8977cfcc
+  world-name: world
+  x: 7.435484299303168
+  y: 34.0
+  z: -0.3650332573136868
+  yaw: -160.00840759277344
+  pitch: -37.7235221862793
